@@ -1,6 +1,6 @@
 # London Listings Price Prediction
 
-Индивидуальный ML-проект: регрессия для предсказания `price` по характеристикам объявлений из `prepared/listings.csv` в Yandex Object Storage.
+регрессия для предсказания `price` по характеристикам объявлений из `prepared/listings.csv` в Yandex Object Storage.
 
 ## Данные и постановка задачи
 
