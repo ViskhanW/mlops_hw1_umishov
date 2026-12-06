@@ -11,5 +11,20 @@ services:
       - model_data:/app/artifacts
     restart: "no"
 
+  api:
+    build:
+      context: .
+      dockerfile: Dockerfile.api
+    environment:
+      MODEL_PATH: /app/artifacts/model.pkl
+    volumes:
+      - model_data:/app/artifacts:ro
+    ports:
+      - "8000:8000"
+    depends_on:
+      train:
+        condition: service_completed_successfully
+    restart: unless-stopped
+
 volumes:
   model_data:
