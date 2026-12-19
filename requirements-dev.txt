@@ -2,3 +2,5 @@
 
 pytest
 httpx2
+streamlit>=1.40,<2.0
+matplotlib>=3.9,<4.0
