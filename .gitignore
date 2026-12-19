@@ -11,4 +11,4 @@ artifacts/*.tmp
 mlflow.db
 mlruns/
 notebooks/artifacts/
-echo "notebooks/artifacts/" >> .gitignore
+/artifacts/model.pkl
