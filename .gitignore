@@ -8,3 +8,7 @@ __pycache__/
 .mypy_cache/
 .ruff_cache/
 artifacts/*.tmp
+mlflow.db
+mlruns/
+notebooks/artifacts/
+echo "notebooks/artifacts/" >> .gitignore
